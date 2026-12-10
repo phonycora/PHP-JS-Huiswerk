@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: rgb(0 0 0 / 60%);
+}
+
+.modal[hidden],
+[hidden] {
+    display: none;
+}
+
+.modal-content {
+    width: min(100%, 24rem);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    background: white;
+}
+
+.modal-content label,
+.modal-content input {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.underage-page {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    color: white;
+    background: #c00;
+    text-align: center;
+}
+
+body.underage {
+    margin: 0;
+}

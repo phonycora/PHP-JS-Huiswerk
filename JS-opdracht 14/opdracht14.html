@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opdracht 14 - Fake cookiewall</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main id="main-content">
+        <h1>Fake cookiewall</h1>
+        <button id="open-modal" type="button">Open de cookiewall</button>
+    </main>
+
+    <section id="age-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-content">
+            <h2 id="modal-title">Leeftijd controleren</h2>
+            <form id="age-form">
+                <label for="age">Wat is je leeftijd?</label>
+                <input id="age" name="age" type="number" min="0" max="130" step="1" required>
+                <button type="submit">Verifieer</button>
+                <button id="close-modal" type="button">Annuleren</button>
+            </form>
+        </div>
+    </section>
+
+    <main id="underage-message" class="underage-page" hidden>
+        <h1>helaas je bent te jong</h1>
+    </main>
+</body>
+</html>
